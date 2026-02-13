@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cyber-toolkit-cli"
+version = "0.1.0"
+description = "Cyber Security Toolkit CLI"
+requires-python = ">=3.10"
+
+[project.scripts]
+cst = "cst.main:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
